@@ -1,0 +1,7 @@
+{
+  "name": "CoalGuard Pro - Industrial Inspection",
+  "description": "Sistema industrial de detecção de contaminantes em esteiras de carvão mineral, suportando variados tamanhos de blocos e finos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
